@@ -1,0 +1,87 @@
+/* Import all CSS files for the gym website */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Core styles */
+@import './styles/globals.css';
+
+/* Component specific styles */
+@import './styles/Navigation.css';
+@import './styles/HeroSection.css';
+@import './styles/AboutSection.css';
+@import './styles/ProgramsSection.css';
+@import './styles/PricingSection.css';
+@import './styles/StatsSection.css';
+@import './styles/TrainersSection.css';
+@import './styles/TestimonialsSection.css';
+@import './styles/ContactSection.css';
+@import './styles/Footer.css';
+
+/* Base styles */
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.05em;
+}
+
+/* Utility Classes */
+.text-gradient {
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(135deg, var(--primary), var(--accent));
+}
+
+.border-gradient {
+  border-image: linear-gradient(135deg, var(--primary), var(--accent)) 1;
+}
+
+.glow-primary {
+  box-shadow: 0 0 60px rgba(239, 68, 68, 0.3);
+}
+
+.glow-accent {
+  box-shadow: 0 0 40px rgba(249, 115, 22, 0.2);
+}
+
+/* 3D perspective utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
